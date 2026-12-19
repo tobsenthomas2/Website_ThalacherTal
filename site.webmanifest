@@ -1,0 +1,11 @@
+{
+  "name": "Dackelzucht vom Schönen Thalacher Tal",
+  "short_name": "Thalacher Tal",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#5C715E",
+  "background_color": "#F9F6F0",
+  "display": "browser"
+}

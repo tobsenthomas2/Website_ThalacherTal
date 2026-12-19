@@ -3,11 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#5C715E">
     
     <!-- SEO Meta Tags -->
     <title>Dackelzucht vom Schönen Thalacher Tal | Liebevolle Welpen</title>
     <meta name="description" content="Liebevolle und seriöse Dackelzucht 'vom Schönen Thalacher Tal'. Entdecken Sie unsere Hündinnen, aktuelle Würfe und unsere Philosophie der Hausaufzucht.">
     <meta name="keywords" content="Dackelzucht, Dackelwelpen, Dackel vom Schönen Thalacher Tal, Welpen kaufen, Rauhhaardackel, seriöse Zucht">
+
+    <!-- Vorschau beim Teilen (WhatsApp, Facebook usw.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:site_name" content="Dackelzucht vom Schönen Thalacher Tal">
+    <meta property="og:url" content="https://thalachertal.de/">
+    <meta property="og:title" content="Dackelzucht vom Schönen Thalacher Tal">
+    <meta property="og:description" content="Liebevolle Rauhhaardackel-Zucht in Thalmässing. Unsere Welpen wachsen mitten in der Familie auf. Aktuelle Wurfplanung: 2027.">
+    <meta property="og:image" content="https://thalachertal.de/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Die Hündinnen Ema und Bea mit ihren Welpen auf dem Sofa">
+    <meta name="twitter:card" content="summary_large_image">
     
     <!-- Lokal eingebundene Schriften (Lora & Nunito), Icons (FontAwesome) und Tailwind CSS -->
     <link rel="stylesheet" href="vendor/fonts/fonts.css">
@@ -118,7 +138,7 @@
     <section id="start" class="relative pt-20 pb-12 lg:pt-28 lg:pb-24 overflow-hidden min-h-[80vh] flex items-center">
         <!-- Hero Background Image (Placeholder simulating nature/dachshund) -->
         <div class="absolute inset-0 z-0">
-            <img src="Fotos/Startseite_Sofa.jpg" alt="Unsere Hündinnen Ema und Bea mit ihren Welpen" style="object-position: center 68%;" class="w-full h-full object-cover opacity-80 mix-blend-multiply">
+            <img src="Fotos/Startseite_Sofa.webp" alt="Unsere Hündinnen Ema und Bea mit ihren Welpen" style="object-position: center 68%;" class="w-full h-full object-cover opacity-80 mix-blend-multiply">
             <div class="absolute inset-0 bg-gradient-to-r from-cream-light/90 via-cream-light/70 to-transparent"></div>
         </div>
 
@@ -170,8 +190,8 @@
                 <!-- Hündin 1 -->
                 <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-cream-dark transition-transform hover:-translate-y-2 duration-300 flex flex-col">
                     <div class="w-full h-80 sm:h-96 bg-earth-dark relative overflow-hidden flex items-center justify-center">
-                        <img src="Fotos/Ema.jpg" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover blur-xl scale-110 opacity-45 pointer-events-none">
-                        <img src="Fotos/Ema.jpg" alt="Hündin Fritzi von der Herrlichen Höh genannt Ema" class="relative z-10 w-full h-full object-contain">
+                        <img loading="lazy" src="Fotos/thumbs/Ema.webp" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover blur-xl scale-110 opacity-45 pointer-events-none">
+                        <img loading="lazy" src="Fotos/Ema.webp" alt="Hündin Fritzi von der Herrlichen Höh genannt Ema" class="relative z-10 w-full h-full object-contain">
                     </div>
                     <div class="p-8 flex flex-col flex-grow">
                         <h3 class="font-serif text-2xl font-bold text-green-soft">Fritzi von der Herrlichen Höh</h3>
@@ -199,8 +219,8 @@
                 <!-- Hündin 2 -->
                 <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-cream-dark transition-transform hover:-translate-y-2 duration-300 flex flex-col">
                     <div class="w-full h-80 sm:h-96 bg-earth-dark relative overflow-hidden flex items-center justify-center">
-                        <img src="Fotos/Bea.jpg" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover blur-xl scale-110 opacity-45 pointer-events-none">
-                        <img src="Fotos/Bea.jpg" alt="Hündin Bea vom Schönen Thalacher Tal" class="relative z-10 w-full h-full object-contain">
+                        <img loading="lazy" src="Fotos/thumbs/Bea.webp" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover blur-xl scale-110 opacity-45 pointer-events-none">
+                        <img loading="lazy" src="Fotos/Bea.webp" alt="Hündin Bea vom Schönen Thalacher Tal" class="relative z-10 w-full h-full object-contain">
                     </div>
                     <div class="p-8 flex flex-col flex-grow">
                         <h3 class="font-serif text-2xl font-bold text-green-soft mb-2">Bea vom Schönen Thalacher Tal</h3>
@@ -307,7 +327,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col lg:flex-row items-center gap-12">
                 <div class="w-full lg:w-1/2">
-                    <img src="Fotos/Garten.jpg" alt="Aufzucht im Haus und Garten" class="rounded-3xl shadow-xl w-full h-auto object-cover">
+                    <img loading="lazy" src="Fotos/Garten.webp" alt="Aufzucht im Haus und Garten" class="rounded-3xl shadow-xl w-full h-auto object-cover">
                 </div>
                 <div class="w-full lg:w-1/2">
                     <h2 class="font-serif text-4xl text-earth-dark mb-6">Aufwachsen im schönen Thalacher Tal</h2>
@@ -411,7 +431,7 @@
             <!-- Züchterin Profil -->
             <div class="mt-16 flex flex-col items-center justify-center text-center">
                 <div class="w-64 sm:w-72 rounded-3xl overflow-hidden shadow-xl border-4 border-white mb-6 bg-earth-dark">
-                    <img src="Fotos/Bild_mit_Zuechterin.jpg" alt="Ihre Züchterin" class="w-full h-auto block">
+                    <img loading="lazy" src="Fotos/Bild_mit_Zuechterin.webp" alt="Ihre Züchterin" class="w-full h-auto block">
                 </div>
                 <h3 class="font-serif text-3xl text-earth-dark font-bold">Elke Delert-Thomas</h3>
                 <p class="text-earth-medium uppercase tracking-wider text-sm font-semibold mt-2">Ihre Züchterin</p>
@@ -502,59 +522,59 @@
 
         // --- Neu: Bildergalerie / Carousel Logik ---
         const galleryData = [
-            { src: 'Fotos/Startseite_Sofa.jpg', thumb: 'Fotos/Startseite_Sofa.jpg', alt: 'Unsere Hündinnen Ema und Bea mit ihren Welpen', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/Portraet_Dackel_1.jpg', thumb: 'Fotos/Portraet_Dackel_1.jpg', alt: 'Rauhhaardackel Porträt', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/Portraet_Dackel_2.jpg', thumb: 'Fotos/Portraet_Dackel_2.jpg', alt: 'Rauhhaardackel Porträt', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/Anfang.jpg', thumb: 'Fotos/Anfang.jpg', alt: 'Dackelwelpen', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/20241226_101612.jpg', thumb: 'Fotos/20241226_101612.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/20250208_091005.jpg', thumb: 'Fotos/20250208_091005.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/20250208_091049.jpg', thumb: 'Fotos/20250208_091049.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/9e09c8f1-7445-4214-a885-759d290f0a58.jpeg', thumb: 'Fotos/9e09c8f1-7445-4214-a885-759d290f0a58.jpeg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/DSC_0261.JPG', thumb: 'Fotos/DSC_0261.JPG', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/DSC_0605.JPG', thumb: 'Fotos/DSC_0605.JPG', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/DSC_0662.JPG', thumb: 'Fotos/DSC_0662.JPG', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/DSC_0688.JPG', thumb: 'Fotos/DSC_0688.JPG', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG_20190120_134230.jpg', thumb: 'Fotos/IMG_20190120_134230.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG_20200926_122007.jpg', thumb: 'Fotos/IMG_20200926_122007.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20180410-WA0005.jpg', thumb: 'Fotos/IMG-20180410-WA0005.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20181015-WA0002.jpg', thumb: 'Fotos/IMG-20181015-WA0002.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20181026-WA0006.jpg', thumb: 'Fotos/IMG-20181026-WA0006.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20181026-WA0008.jpg', thumb: 'Fotos/IMG-20181026-WA0008.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20190505-WA0005.jpg', thumb: 'Fotos/IMG-20190505-WA0005.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20190512-WA0008.jpg', thumb: 'Fotos/IMG-20190512-WA0008.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20200814-WA0011.jpg', thumb: 'Fotos/IMG-20200814-WA0011.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20200823-WA0002.jpg', thumb: 'Fotos/IMG-20200823-WA0002.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20200923-WA0012.jpg', thumb: 'Fotos/IMG-20200923-WA0012.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20200923-WA0016.jpg', thumb: 'Fotos/IMG-20200923-WA0016.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20200923-WA0020.jpg', thumb: 'Fotos/IMG-20200923-WA0020.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20211113-WA0002.jpg', thumb: 'Fotos/IMG-20211113-WA0002.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20211122-WA0002.jpg', thumb: 'Fotos/IMG-20211122-WA0002.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20211126-WA0013.jpg', thumb: 'Fotos/IMG-20211126-WA0013.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20211126-WA0019.jpg', thumb: 'Fotos/IMG-20211126-WA0019.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20211213-WA0001.jpg', thumb: 'Fotos/IMG-20211213-WA0001.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20230830-WA0004.jpg', thumb: 'Fotos/IMG-20230830-WA0004.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20231028-WA0002.jpg', thumb: 'Fotos/IMG-20231028-WA0002.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20231030-WA0010.jpg', thumb: 'Fotos/IMG-20231030-WA0010.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20231110-WA0000.jpg', thumb: 'Fotos/IMG-20231110-WA0000.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20231117-WA0000.jpg', thumb: 'Fotos/IMG-20231117-WA0000.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20231117-WA0002.jpg', thumb: 'Fotos/IMG-20231117-WA0002.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20231216-WA0000.jpg', thumb: 'Fotos/IMG-20231216-WA0000.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20241117-WA0003.jpg', thumb: 'Fotos/IMG-20241117-WA0003.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20241124-WA0003.jpg', thumb: 'Fotos/IMG-20241124-WA0003.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20241202-WA0006.jpg', thumb: 'Fotos/IMG-20241202-WA0006.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20241202-WA0021.jpg', thumb: 'Fotos/IMG-20241202-WA0021.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20250101-WA0000.jpg', thumb: 'Fotos/IMG-20250101-WA0000.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20250108-WA0001.jpg', thumb: 'Fotos/IMG-20250108-WA0001.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20250108-WA0007.jpg', thumb: 'Fotos/IMG-20250108-WA0007.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20250108-WA0009.jpg', thumb: 'Fotos/IMG-20250108-WA0009.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20250108-WA0020.jpg', thumb: 'Fotos/IMG-20250108-WA0020.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20250108-WA0022.jpg', thumb: 'Fotos/IMG-20250108-WA0022.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20250108-WA0023.jpg', thumb: 'Fotos/IMG-20250108-WA0023.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20250108-WA0024.jpg', thumb: 'Fotos/IMG-20250108-WA0024.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20250210-WA0003.jpg', thumb: 'Fotos/IMG-20250210-WA0003.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20250430-WA0002.jpg', thumb: 'Fotos/IMG-20250430-WA0002.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/IMG-20260219-WA0012.jpg', thumb: 'Fotos/IMG-20260219-WA0012.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
-            { src: 'Fotos/Laura & Tobi-548.jpg', thumb: 'Fotos/Laura & Tobi-548.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' }
+            { src: 'Fotos/Startseite_Sofa.webp', thumb: 'Fotos/thumbs/Startseite_Sofa.webp', alt: 'Unsere Hündinnen Ema und Bea mit ihren Welpen', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/Portraet_Dackel_1.webp', thumb: 'Fotos/thumbs/Portraet_Dackel_1.webp', alt: 'Rauhhaardackel Porträt', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/Portraet_Dackel_2.webp', thumb: 'Fotos/thumbs/Portraet_Dackel_2.webp', alt: 'Rauhhaardackel Porträt', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/Anfang.webp', thumb: 'Fotos/thumbs/Anfang.webp', alt: 'Dackelwelpen', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/20241226_101612.webp', thumb: 'Fotos/thumbs/20241226_101612.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/20250208_091005.webp', thumb: 'Fotos/thumbs/20250208_091005.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/20250208_091049.webp', thumb: 'Fotos/thumbs/20250208_091049.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/9e09c8f1-7445-4214-a885-759d290f0a58.webp', thumb: 'Fotos/thumbs/9e09c8f1-7445-4214-a885-759d290f0a58.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/DSC_0261.webp', thumb: 'Fotos/thumbs/DSC_0261.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/DSC_0605.webp', thumb: 'Fotos/thumbs/DSC_0605.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/DSC_0662.webp', thumb: 'Fotos/thumbs/DSC_0662.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/DSC_0688.webp', thumb: 'Fotos/thumbs/DSC_0688.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG_20190120_134230.webp', thumb: 'Fotos/thumbs/IMG_20190120_134230.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG_20200926_122007.webp', thumb: 'Fotos/thumbs/IMG_20200926_122007.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20180410-WA0005.webp', thumb: 'Fotos/thumbs/IMG-20180410-WA0005.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20181015-WA0002.webp', thumb: 'Fotos/thumbs/IMG-20181015-WA0002.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20181026-WA0006.webp', thumb: 'Fotos/thumbs/IMG-20181026-WA0006.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20181026-WA0008.webp', thumb: 'Fotos/thumbs/IMG-20181026-WA0008.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20190505-WA0005.webp', thumb: 'Fotos/thumbs/IMG-20190505-WA0005.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20190512-WA0008.webp', thumb: 'Fotos/thumbs/IMG-20190512-WA0008.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20200814-WA0011.webp', thumb: 'Fotos/thumbs/IMG-20200814-WA0011.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20200823-WA0002.webp', thumb: 'Fotos/thumbs/IMG-20200823-WA0002.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20200923-WA0012.webp', thumb: 'Fotos/thumbs/IMG-20200923-WA0012.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20200923-WA0016.webp', thumb: 'Fotos/thumbs/IMG-20200923-WA0016.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20200923-WA0020.webp', thumb: 'Fotos/thumbs/IMG-20200923-WA0020.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20211113-WA0002.webp', thumb: 'Fotos/thumbs/IMG-20211113-WA0002.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20211122-WA0002.webp', thumb: 'Fotos/thumbs/IMG-20211122-WA0002.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20211126-WA0013.webp', thumb: 'Fotos/thumbs/IMG-20211126-WA0013.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20211126-WA0019.webp', thumb: 'Fotos/thumbs/IMG-20211126-WA0019.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20211213-WA0001.webp', thumb: 'Fotos/thumbs/IMG-20211213-WA0001.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20230830-WA0004.webp', thumb: 'Fotos/thumbs/IMG-20230830-WA0004.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20231028-WA0002.webp', thumb: 'Fotos/thumbs/IMG-20231028-WA0002.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20231030-WA0010.webp', thumb: 'Fotos/thumbs/IMG-20231030-WA0010.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20231110-WA0000.webp', thumb: 'Fotos/thumbs/IMG-20231110-WA0000.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20231117-WA0000.webp', thumb: 'Fotos/thumbs/IMG-20231117-WA0000.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20231117-WA0002.webp', thumb: 'Fotos/thumbs/IMG-20231117-WA0002.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20231216-WA0000.webp', thumb: 'Fotos/thumbs/IMG-20231216-WA0000.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20241117-WA0003.webp', thumb: 'Fotos/thumbs/IMG-20241117-WA0003.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20241124-WA0003.webp', thumb: 'Fotos/thumbs/IMG-20241124-WA0003.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20241202-WA0006.webp', thumb: 'Fotos/thumbs/IMG-20241202-WA0006.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20241202-WA0021.webp', thumb: 'Fotos/thumbs/IMG-20241202-WA0021.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20250101-WA0000.webp', thumb: 'Fotos/thumbs/IMG-20250101-WA0000.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20250108-WA0001.webp', thumb: 'Fotos/thumbs/IMG-20250108-WA0001.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20250108-WA0007.webp', thumb: 'Fotos/thumbs/IMG-20250108-WA0007.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20250108-WA0009.webp', thumb: 'Fotos/thumbs/IMG-20250108-WA0009.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20250108-WA0020.webp', thumb: 'Fotos/thumbs/IMG-20250108-WA0020.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20250108-WA0022.webp', thumb: 'Fotos/thumbs/IMG-20250108-WA0022.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20250108-WA0023.webp', thumb: 'Fotos/thumbs/IMG-20250108-WA0023.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20250108-WA0024.webp', thumb: 'Fotos/thumbs/IMG-20250108-WA0024.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20250210-WA0003.webp', thumb: 'Fotos/thumbs/IMG-20250210-WA0003.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20250430-WA0002.webp', thumb: 'Fotos/thumbs/IMG-20250430-WA0002.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/IMG-20260219-WA0012.webp', thumb: 'Fotos/thumbs/IMG-20260219-WA0012.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/Laura_Tobi-548.webp', thumb: 'Fotos/thumbs/Laura_Tobi-548.webp', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' }
         ];
 
         let currentGalleryIndex = 0;
@@ -577,7 +597,7 @@
             setTimeout(() => {
                 mainImage.src = data.src;
                 mainImage.alt = data.alt;
-                if (bgImage) bgImage.src = data.src;
+                if (bgImage) bgImage.src = data.thumb;
                 captionText.textContent = data.caption;
                 counterText.textContent = `${index + 1} / ${galleryData.length}`;
                 mainImage.style.opacity = 1;
@@ -623,6 +643,8 @@
             galleryData.forEach((data, index) => {
                 const img = document.createElement('img');
                 img.src = data.thumb;
+                img.loading = 'lazy';
+                img.decoding = 'async';
                 img.alt = `Vorschau ${index + 1}`;
                 img.className = 'w-16 h-16 sm:w-20 sm:h-20 object-cover rounded-lg cursor-pointer transition-all hover:opacity-100 flex-shrink-0 opacity-50';
                 img.onclick = () => updateGallery(index);
