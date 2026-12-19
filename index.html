@@ -118,7 +118,7 @@
     <section id="start" class="relative pt-20 pb-12 lg:pt-28 lg:pb-24 overflow-hidden min-h-[80vh] flex items-center">
         <!-- Hero Background Image (Placeholder simulating nature/dachshund) -->
         <div class="absolute inset-0 z-0">
-            <img src="Fotos/Anfang.jpg" alt="Dackel in der Natur" class="w-full h-full object-cover opacity-80 mix-blend-multiply">
+            <img src="Fotos/Startseite_Sofa.jpg" alt="Unsere Hündinnen Ema und Bea mit ihren Welpen" style="object-position: center 68%;" class="w-full h-full object-cover opacity-80 mix-blend-multiply">
             <div class="absolute inset-0 bg-gradient-to-r from-cream-light/90 via-cream-light/70 to-transparent"></div>
         </div>
 
@@ -168,22 +168,23 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
                 <!-- Hündin 1 -->
-                <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-cream-dark transition-transform hover:-translate-y-2 duration-300">
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-cream-dark transition-transform hover:-translate-y-2 duration-300 flex flex-col">
                     <div class="w-full h-80 sm:h-96 bg-earth-dark relative overflow-hidden flex items-center justify-center">
                         <img src="Fotos/Ema.jpg" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover blur-xl scale-110 opacity-45 pointer-events-none">
-                        <img src="Fotos/Ema.jpg" alt="Hündin Ema" class="relative z-10 w-full h-full object-contain">
+                        <img src="Fotos/Ema.jpg" alt="Hündin Fritzi von der Herrlichen Höh genannt Ema" class="relative z-10 w-full h-full object-contain">
                     </div>
-                    <div class="p-8">
-                        <h3 class="font-serif text-2xl font-bold text-green-soft mb-2">Ema</h3>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="font-serif text-2xl font-bold text-green-soft">Fritzi von der Herrlichen Höh</h3>
+                        <p class="text-sm italic text-earth-dark/70 mt-1 mb-2">genannt Ema</p>
                         <p class="text-sm text-earth-medium font-semibold mb-6 uppercase tracking-wide">Rauhhaardackel Standard</p>
                         
                         <div class="space-y-3 text-earth-dark/80 mb-6">
-                            <p><strong>Geburtsdatum:</strong> 15.04.2020</p>
+                            <p><strong>Geburtsdatum:</strong> 19.02.2016</p>
                             <p><strong>Farbe:</strong> Saufarben</p>
                             <p><strong>Charakter:</strong> Verschmust, aufmerksam, sehr kinderlieb und mit einem ausgeprägten "Will to please".</p>
                         </div>
                         
-                        <div class="bg-cream-dark p-4 rounded-xl">
+                        <div class="bg-cream-dark p-4 rounded-xl mt-auto">
                             <h4 class="font-semibold text-earth-dark mb-2"><i class="fa-solid fa-stethoscope mr-2 text-green-soft"></i>Gesundheit & Zuchtzulassung</h4>
                             <ul class="text-sm space-y-1 text-earth-dark/80">
                                 <li>• Frei von PRA und Katarakt</li>
@@ -196,22 +197,22 @@
                 </div>
 
                 <!-- Hündin 2 -->
-                <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-cream-dark transition-transform hover:-translate-y-2 duration-300">
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-cream-dark transition-transform hover:-translate-y-2 duration-300 flex flex-col">
                     <div class="w-full h-80 sm:h-96 bg-earth-dark relative overflow-hidden flex items-center justify-center">
                         <img src="Fotos/Bea.jpg" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover blur-xl scale-110 opacity-45 pointer-events-none">
                         <img src="Fotos/Bea.jpg" alt="Hündin Bea" class="relative z-10 w-full h-full object-contain">
                     </div>
-                    <div class="p-8">
+                    <div class="p-8 flex flex-col flex-grow">
                         <h3 class="font-serif text-2xl font-bold text-green-soft mb-2">Bea</h3>
-                        <p class="text-sm text-earth-medium font-semibold mb-6 uppercase tracking-wide">Zwergdackel Kurzhaar</p>
+                        <p class="text-sm text-earth-medium font-semibold mb-6 uppercase tracking-wide">Rauhhaardackel Standard</p>
                         
                         <div class="space-y-3 text-earth-dark/80 mb-6">
-                            <p><strong>Geburtsdatum:</strong> 02.11.2021</p>
-                            <p><strong>Farbe:</strong> Rot</p>
+                            <p><strong>Geburtsdatum:</strong> 09.08.2020</p>
+                            <p><strong>Farbe:</strong> Saufarben</p>
                             <p><strong>Charakter:</strong> Temperamentvoll, neugierig, absolut furchtlos und ein echter kleiner Clown im Alltag.</p>
                         </div>
                         
-                        <div class="bg-cream-dark p-4 rounded-xl">
+                        <div class="bg-cream-dark p-4 rounded-xl mt-auto">
                             <h4 class="font-semibold text-earth-dark mb-2"><i class="fa-solid fa-stethoscope mr-2 text-green-soft"></i>Gesundheit & Zuchtzulassung</h4>
                             <ul class="text-sm space-y-1 text-earth-dark/80">
                                 <li>• Frei von PRA und Katarakt</li>
@@ -235,12 +236,19 @@
                 
                 <!-- Status Banner -->
                 <div class="inline-block bg-white border-2 border-earth-medium px-6 py-4 rounded-2xl shadow-sm">
-                    <div class="flex items-center gap-3">
-                        <span class="flex h-3 w-3 relative">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-earth-medium opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-3 w-3 bg-earth-medium"></span>
-                        </span>
-                        <p class="text-earth-dark font-semibold text-lg">Wurfplanung: <span class="text-earth-medium font-normal">Aktuell sind alle Welpen vergeben. Unser nächster Wurf ist für 2027 geplant.</span></p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 text-earth-dark">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-paw text-green-soft"></i>
+                            <p class="font-semibold text-lg">Letzter Wurf: <span class="text-earth-medium font-normal">15.11.2024</span></p>
+                        </div>
+                        <span class="hidden sm:block text-earth-dark/60">|</span>
+                        <div class="flex items-center gap-3">
+                            <span class="flex h-3 w-3 relative flex-shrink-0">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-earth-medium opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-3 w-3 bg-earth-medium"></span>
+                            </span>
+                            <p class="font-semibold text-lg">Aktuelle Wurfplanung: <span class="text-earth-medium font-normal">2027</span></p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -491,6 +499,10 @@
 
         // --- Neu: Bildergalerie / Carousel Logik ---
         const galleryData = [
+            { src: 'Fotos/Startseite_Sofa.jpg', thumb: 'Fotos/Startseite_Sofa.jpg', alt: 'Unsere Hündinnen Ema und Bea mit ihren Welpen', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/Portraet_Dackel_1.jpg', thumb: 'Fotos/Portraet_Dackel_1.jpg', alt: 'Rauhhaardackel Porträt', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/Portraet_Dackel_2.jpg', thumb: 'Fotos/Portraet_Dackel_2.jpg', alt: 'Rauhhaardackel Porträt', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
+            { src: 'Fotos/Anfang.jpg', thumb: 'Fotos/Anfang.jpg', alt: 'Dackelwelpen', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
             { src: 'Fotos/20241226_101612.jpg', thumb: 'Fotos/20241226_101612.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
             { src: 'Fotos/20250208_091005.jpg', thumb: 'Fotos/20250208_091005.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
             { src: 'Fotos/20250208_091049.jpg', thumb: 'Fotos/20250208_091049.jpg', alt: 'Dackelwelpe', caption: 'Unsere Dackel vom Schönen Thalacher Tal' },
